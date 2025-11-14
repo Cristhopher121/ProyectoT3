@@ -1,0 +1,6 @@
+21,21,12,21.0,false
+21,21,12,21.0,false
+Liz,939290980,Movistar,15.0,false
+Liz,939290580,Claro,5.0,false
+Liz,939400500,Claro,5.0,false
+Liz,939400500,Claro,5.0,true
